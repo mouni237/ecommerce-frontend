@@ -1,0 +1,98 @@
+.add-product-bg {
+  min-height: 85vh;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+     url("https://drgraphical.in/wp-content/uploads/2026/11/ecommerce-seo-services-in-delhi-scaled.png");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.add-product-card {
+  background-color: rgba(20, 25, 35, 0.7);
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 1150px;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.add-product-card h2 {
+  width: 100%;
+  color: white;
+  margin-bottom: 15px;
+}
+
+.textField {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  max-width: 510px;
+  width: 100%;
+}
+
+.textField .MuiTextField-root {
+  width: 240px;
+}
+
+.textField .MuiOutlinedInput-root {
+  background-color: rgba(255, 255, 255, 0.15);
+  color: white;
+}
+
+.textField .MuiOutlinedInput-notchedOutline {
+  border-color: white;
+}
+
+.textField .MuiInputLabel-root {
+  color: lightgray;
+}
+
+.preview-box {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.preview-img {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.buttonTextField {
+  width: 100%;
+}
+
+.add-btn {
+  background-color: white !important;
+  color: black !important;
+  font-weight: bold !important;
+  padding: 10px 30px !important;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

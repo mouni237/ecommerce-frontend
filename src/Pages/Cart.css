@@ -1,0 +1,294 @@
+.cart-page {
+  min-height: 100vh;
+  padding: 25px 15px;
+  background: radial-gradient(circle at top left, #1c101b 0%, #0d0d10 45%, #0c1915 100%);
+  color: #f8fafc;
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+}
+
+.cart-heading {
+  font-size: 26px;
+  font-weight: 700;
+  background: linear-gradient(90deg, #f472b6, #6ee7b7);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: 1px;
+  margin-bottom: 18px;
+}
+
+/* Compact Summary Card */
+.summary-card {
+  max-width: 440px;
+  margin: 0 auto 20px auto;
+  background: rgba(18, 18, 22, 0.9);
+  border: 1px solid rgba(244, 114, 182, 0.35);
+  border-radius: 14px;
+  padding: 15px 18px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+}
+
+.summary-card h3 {
+  color: #f9a8d4;
+  margin: 0 0 8px 0;
+  border-bottom: 1px solid #27272e;
+  padding-bottom: 8px;
+  font-size: 15px;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  margin: 6px 0;
+  font-size: 13.5px;
+  color: #d4d4d8;
+}
+
+.green-text {
+  color: #6ee7b7;
+  font-weight: 600;
+}
+
+.summary-total {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px dashed rgba(110, 231, 183, 0.35);
+  font-size: 16px;
+  font-weight: 700;
+  color: #6ee7b7;
+}
+
+/* Compact Checkout Inputs */
+.checkout-box {
+  max-width: 720px;
+  margin: 0 auto 24px auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.checkout-box input {
+  padding: 9px 13px;
+  border-radius: 8px;
+  border: 1px solid #2e2e36;
+  background: #141418;
+  color: #ffffff;
+  width: 190px;
+  font-size: 13.5px;
+  outline: none;
+}
+
+.checkout-box input:focus {
+  border-color: #f472b6;
+}
+
+.gold-btn {
+  background: linear-gradient(135deg, #ec4899, #10b981);
+  color: #ffffff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.gold-btn:hover {
+  transform: translateY(-1px);
+  opacity: 0.95;
+}
+
+.outline-btn {
+  background: rgba(20, 20, 24, 0.9);
+  color: #f9a8d4;
+  border: 1px solid rgba(244, 114, 182, 0.45);
+  padding: 9px 18px;
+  border-radius: 8px;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.outline-btn:hover {
+  border-color: #6ee7b7;
+  color: #6ee7b7;
+}
+
+/* Kutti & Neat Product Grid (4 cards per row) */
+.cart-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 15px;
+  max-width: 1050px;
+  margin: 0 auto;
+}
+
+.cart-card {
+  background: #141418;
+  border: 1.5px solid #26262e;
+  border-radius: 12px;
+  padding: 11px;
+  cursor: pointer;
+  transition: 0.2s;
+  text-align: left;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.45);
+}
+
+.cart-card:hover {
+  border-color: rgba(244, 114, 182, 0.5);
+  transform: translateY(-2px);
+}
+
+.selected-card {
+  border-color: #6ee7b7;
+  background: linear-gradient(160deg, #1b131b 0%, #111c19 100%);
+  box-shadow: 0 0 14px rgba(110, 231, 183, 0.18);
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 7px;
+}
+
+.select-label {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-weight: 600;
+  color: #f9a8d4;
+  font-size: 11.5px;
+}
+
+.badge {
+  background: rgba(244, 114, 182, 0.14);
+  color: #f9a8d4;
+  border: 1px solid rgba(244, 114, 182, 0.3);
+  padding: 2px 7px;
+  border-radius: 12px;
+  font-size: 10px;
+}
+
+/* Kutti & Neat Image */
+.cart-img {
+  width: 100%;
+  height: 135px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  border: 1px solid #27272f;
+}
+
+.prod-title {
+  margin: 3px 0;
+  color: #ffffff;
+  font-size: 15px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.rating-text {
+  margin: 2px 0;
+  font-size: 11.5px;
+  color: #f9a8d4;
+  font-weight: 600;
+}
+
+.price-line {
+  margin: 6px 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: #71717a;
+  font-size: 12px;
+}
+
+.new-price {
+  font-size: 15px;
+  font-weight: 700;
+  color: #6ee7b7;
+}
+
+.off-badge {
+  background: rgba(244, 114, 182, 0.2);
+  color: #f472b6;
+  border: 1px solid #f472b6;
+  font-size: 10px;
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.orig-pill {
+  background: rgba(110, 231, 183, 0.14);
+  color: #6ee7b7;
+  font-size: 10px;
+  padding: 1px 5px;
+  border-radius: 4px;
+}
+
+/* Compact Qty Controls */
+.qty-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: #0d0d10;
+  border: 1px solid #26262e;
+  padding: 5px;
+  border-radius: 8px;
+  margin: 8px 0;
+  font-size: 12.5px;
+}
+
+.qty-box button {
+  background: rgba(244, 114, 182, 0.18);
+  color: #f9a8d4;
+  border: 1px solid rgba(244, 114, 182, 0.4);
+  width: 23px;
+  height: 23px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.qty-box button:hover {
+  background: #6ee7b7;
+  color: #0d0d10;
+}
+
+.remove-btn {
+  width: 100%;
+  background: rgba(244, 114, 182, 0.12);
+  color: #f472b6;
+  border: 1px solid rgba(244, 114, 182, 0.35);
+  padding: 6px;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.remove-btn:hover {
+  background: #ec4899;
+  color: #ffffff;
+}
+
+.nav-buttons {
+  margin-top: 28px;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
